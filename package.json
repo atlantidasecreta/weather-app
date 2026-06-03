@@ -1,0 +1,18 @@
+{
+  "name": "weather-app",
+  "version": "1.0.0",
+  "description": "Aplicación web moderna para consultar el clima en tiempo real",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "npx http-server -c-1"
+  },
+  "keywords": [
+    "weather",
+    "clima",
+    "openweathermap",
+    "web-app"
+  ],
+  "author": "atlantidasecreta",
+  "license": "MIT"
+}

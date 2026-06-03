@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App - Aplicación de Clima</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>☀️ Weather App</h1>
+            <p>Consulta el clima en tiempo real</p>
+        </header>
+
+        <section class="search-section">
+            <div class="search-box">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    placeholder="Buscar ciudad..."
+                    class="search-input"
+                >
+                <button id="searchBtn" class="search-btn">Buscar</button>
+            </div>
+            <button id="geolocationBtn" class="geolocation-btn">📍 Mi Ubicación</button>
+        </section>
+
+        <section class="weather-section">
+            <div id="currentWeather" class="current-weather">
+                <div class="weather-loading">Cargando clima...</div>
+            </div>
+
+            <div id="forecast" class="forecast-section">
+                <h2>Pronóstico de 5 días</h2>
+                <div id="forecastContainer" class="forecast-container"></div>
+            </div>
+        </section>
+
+        <footer>
+            <p>Datos obtenidos de OpenWeatherMap</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
